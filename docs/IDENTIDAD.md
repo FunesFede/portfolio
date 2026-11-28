@@ -5,11 +5,13 @@
 Oscura, sobria y cercana. El color de marca aparece como firma, no como relleno. Sin degradados, brillos, ruido ni animaciones en loop.
 
 ## Voz
+
 - Voseo rioplatense, frases cortas, primero la acción.
 - Sin mayúsculas sostenidas ni signos de exclamación.
 - Se conservan los guiños de foca y océano ("sumergido en código", "inmersiones", "volver a la superficie"), siempre medidos.
 
 ## Monograma
+
 Una "f" minúscula sobre la grilla de 64, con trazo uniforme de 8 y extremos rectos.
 
 - **Asta con cabeza en arco:** `M24 58 V22 A12 12 0 0 1 48 22`, en blanco o `currentColor`.
@@ -29,6 +31,7 @@ Una "f" minúscula sobre la grilla de 64, con trazo uniforme de 8 y extremos rec
 | `src/components/Monograma.jsx` | SVG en línea para la interfaz |
 
 ## Color
+
 Tokens en `src/index.css` (`@theme`). En los componentes se usan clases de Tailwind, nunca hex sueltos.
 
 | Token | Valor | Uso |
@@ -43,16 +46,20 @@ Tokens en `src/index.css` (`@theme`). En los componentes se usan clases de Tailw
 - Una acción principal por pantalla, en `brand-navy`. `brand-blue` nunca va de fondo con texto blanco.
 
 ## Tipografía
+
 Geist (400 para textos, 600 para títulos) y Geist Mono para años, índices, tags y metadatos. Las dos están self-hosted en `public/fonts/`.
 
 ## Elementos gráficos
+
 Salen del monograma: el **arco** de la cabeza y la **barra** del travesaño, más bloques planos con radio `lg`/`xl`. Los arcos alternados forman olas (`franja-arcos.svg`). Están en `public/brand/elementos/`.
 
 - Van al costado del texto, nunca debajo, con opacidad del 40 al 50 %, y se ocultan debajo de `lg` (`BrandArt.jsx`).
 - Como máximo cinco colores por pieza, y sin degradados.
 
 ## Layout
+
 La página es un bento grid (`src/components/Bento.jsx`): 1, 2 y 4 columnas según el ancho, con las filas a la altura del contenido. Cada tile es `rounded-xl bg-card ring-1 ring-border`, con `hover:ring-brand-blue` en todos. Los bentos internos (Tecnologías, Formación) van dentro de una bandeja `bg-muted/30` con `p-2` y `gap-2`, radio `1.25rem` (el `xl` de adentro más el padding), y abren con un tile de título marcado por la barra azul del travesaño. Ningún tile lleva fondo `brand-navy`: la única pieza plena es el botón principal.
 
 ## Proyectos de terceros
+
 Cada proyecto se muestra con su propia marca, tal como es. Por ejemplo, la tarjeta de Carrera Tracker usa su `logo.svg` oficial con `h-8 w-auto`. Es el único lugar donde aparece violeta.
