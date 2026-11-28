@@ -51,5 +51,8 @@ Salen del monograma: el **arco** de la cabeza y la **barra** del travesaño, má
 - Van al costado del texto, nunca debajo, con opacidad del 40 al 50 %, y se ocultan debajo de `lg` (`BrandArt.jsx`).
 - Como máximo cinco colores por pieza, y sin degradados.
 
+## Layout
+La página es un bento grid (`src/components/Bento.jsx`): 1, 2 y 4 columnas según el ancho, con las filas a la altura del contenido. Cada tile es `rounded-xl bg-card ring-1 ring-border`, con `hover:ring-brand-blue` en todos. Los bentos internos (Tecnologías, Formación) van dentro de una bandeja `bg-muted/30` con `p-2` y `gap-2`, radio `1.25rem` (el `xl` de adentro más el padding), y abren con un tile de título marcado por la barra azul del travesaño. Ningún tile lleva fondo `brand-navy`: la única pieza plena es el botón principal.
+
 ## Proyectos de terceros
 Cada proyecto se muestra con su propia marca, tal como es. Por ejemplo, la tarjeta de Carrera Tracker usa su `logo.svg` oficial con `h-8 w-auto`. Es el único lugar donde aparece violeta.

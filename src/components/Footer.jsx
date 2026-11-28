@@ -9,7 +9,7 @@ export default function Footer() {
 
 	return (
 		<footer className='border-t border-border py-12'>
-			<div className='mx-auto grid w-full max-w-6xl gap-10 px-4 sm:px-6 md:grid-cols-[1fr_auto]'>
+			<div className='mx-auto grid w-full max-w-6xl lg:max-w-none gap-10 px-4 sm:px-6 lg:px-8 md:grid-cols-[1fr_auto]'>
 				<div>
 					<div className='flex items-center gap-3'>
 						<Monograma className='h-10 w-auto text-foreground' />

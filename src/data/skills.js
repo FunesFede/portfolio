@@ -1,7 +1,7 @@
 export const TECNOLOGIAS = [
 	{ grupo: "Lenguajes", items: ["JavaScript", "TypeScript", "Python", "Java", "SQL"] },
-	{ grupo: "Web", items: ["React", "Vite", "Tailwind CSS", "HTML", "CSS"] },
-	{ grupo: "Backend y datos", items: ["Node.js", "Firebase", "Microsoft SQL Server"] },
+	{ grupo: "Web", items: ["React", "Vite", "Tailwind CSS", "HTML", "CSS", "shadcn/ui"] },
+	{ grupo: "Backend y datos", items: ["Node.js", "Firebase", "Microsoft SQL Server", "MongoDB"] },
 	{ grupo: "Herramientas", items: ["Git", "GitHub", "Linux", "Docker"] },
 ];
 
@@ -17,25 +17,19 @@ export const FORMACION = [
 	{
 		area: "Datos y modelos",
 		frase: "Ordenar la información y sacarle conclusiones.",
-		habilidades: ["Modelado relacional y SQL", "Estadística", "Simulación", "Investigación operativa"],
-		materias: ["Bases de Datos", "Probabilidad y Estadística", "Simulación", "Investigación Operativa"],
+		habilidades: ["Modelado relacional y SQL", "Modelos no relacionales (MongoDB y Firestore)"],
+		materias: ["Bases de Datos", "Investigación Operativa"],
 	},
 	{
 		area: "Sistemas e infraestructura",
 		frase: "Entender qué pasa debajo del código.",
-		habilidades: ["Sistemas operativos", "Redes y comunicación de datos", "Arquitectura de computadoras", "DevOps"],
-		materias: ["Sistemas Operativos", "Redes de Datos", "Comunicación de Datos", "Arquitectura de Computadoras", "Desarrollo y Operaciones DevOps"],
+		habilidades: ["DevOps", "CI/CD"],
+		materias: ["Sistemas Operativos", "Redes de Datos", "Comunicación de Datos", "Arquitectura de Computadoras"],
 	},
 	{
 		area: "Ingeniería de software",
 		frase: "Diseñar sistemas que se puedan mantener y crecer.",
-		habilidades: [
-			"Ingeniería de requerimientos: relevamiento, casos de uso e historias de usuario",
-			"Análisis y diseño de sistemas",
-			"Patrones de diseño",
-			"Calidad y testing",
-			"Seguridad en el desarrollo",
-		],
+		habilidades: ["Ingeniería de requerimientos: relevamiento, casos de uso e historias de usuario", "Análisis y diseño de sistemas", "Patrones de diseño"],
 		materias: [
 			"Análisis de Sistemas de Información",
 			"Diseño de Sistemas de Información",
@@ -49,11 +43,7 @@ export const FORMACION = [
 	{
 		area: "Modelado y metodologías",
 		frase: "Dibujar el sistema antes de construirlo y trabajar en equipo.",
-		habilidades: [
-			"UML: diagramas de clases, casos de uso, secuencia y actividades",
-			"Modelo entidad-relación",
-			"Metodologías ágiles: Scrum y Kanban",
-		],
+		habilidades: ["UML: diagramas de clases, casos de uso, secuencia y actividades", "Modelo entidad-relación", "Metodologías ágiles: Scrum y Kanban"],
 		materias: ["Análisis de Sistemas de Información", "Diseño de Sistemas de Información", "Bases de Datos", "Ingeniería y Calidad de Software"],
 	},
 ];
