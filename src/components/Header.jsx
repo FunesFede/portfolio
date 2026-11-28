@@ -30,7 +30,7 @@ export default function Header() {
 					solid ? "border-border bg-brand-black/85 backdrop-blur-md" : "border-transparent"
 				}`}
 			>
-				<div className='mx-auto flex h-full w-full max-w-6xl items-center justify-between px-4 sm:px-6'>
+				<div className='mx-auto flex h-full w-full max-w-6xl lg:max-w-none items-center justify-between px-4 sm:px-6 lg:px-8'>
 					<a href='#inicio' className='flex items-center gap-2.5 rounded-md' aria-label='Fede, ir al inicio'>
 						<Monograma className='h-7 w-auto text-foreground' />
 						<span className='text-xl font-semibold leading-[0.98] tracking-[-0.02em]'>Fede</span>

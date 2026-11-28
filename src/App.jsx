@@ -1,8 +1,5 @@
 import Header from "./components/Header";
-import Hero from "./components/Hero";
-import Projects from "./components/Projects";
-import Skills from "./components/Skills";
-import Contact from "./components/Contact";
+import Bento from "./components/Bento";
 import Footer from "./components/Footer";
 
 export default function App() {
@@ -15,11 +12,8 @@ export default function App() {
 				Saltar al contenido
 			</a>
 			<Header />
-			<main id='contenido'>
-				<Hero />
-				<Projects />
-				<Skills />
-				<Contact />
+			<main id='contenido' className='pt-24 pb-16'>
+				<Bento />
 			</main>
 			<Footer />
 		</>
