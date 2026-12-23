@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- Portada del perfil de LinkedIn (1584 × 396). Se exporta a perfil.png a 2x. La foto de perfil tapa la parte de abajo del tile izquierdo: ahí no va contenido. Reglas en docs/IDENTIDAD.md -->
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Portada de LinkedIn · Fede</title>
+		<style>
+			@font-face {
+				font-family: "Geist";
+				src: url("../../public/fonts/Geist-Variable.woff2") format("woff2");
+				font-weight: 100 900;
+			}
+			* {
+				box-sizing: border-box;
+				margin: 0;
+			}
+			body {
+				width: 1584px;
+				height: 396px;
+				padding: 28px;
+				display: grid;
+				grid-template-columns: 472px 1fr 360px;
+				grid-template-rows: 100%;
+				gap: 16px;
+				background: #0a0a0b;
+				color: #fafafa;
+				font-family: "Geist", sans-serif;
+				-webkit-font-smoothing: antialiased;
+			}
+			.tile {
+				border-radius: 20px;
+				border: 1.5px solid hsl(240 3.7% 15.9%);
+				overflow: hidden;
+			}
+			.intro {
+				padding: 40px 48px;
+				display: flex;
+				flex-direction: column;
+			}
+			h1 {
+				margin-left: -4px;
+				font-size: 88px;
+				font-weight: 600;
+				line-height: 1;
+				letter-spacing: -0.035em;
+			}
+			.azul {
+				color: #5b9dff;
+			}
+			.url {
+				margin-top: auto;
+				display: flex;
+				align-items: center;
+				gap: 14px;
+				font-size: 34px;
+				font-weight: 600;
+				letter-spacing: -0.01em;
+				color: #5b9dff;
+			}
+			.foto img {
+				display: block;
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+			}
+			.olas {
+				display: grid;
+				place-items: start center;
+				padding-top: 48px;
+			}
+			.olas img {
+				width: 376px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="tile olas"><img src="../../public/brand/elementos/franja-arcos.svg" alt="" /></div>
+		<section class="tile intro">
+			<h1>Sumergido<br />en <span class="azul">código</span></h1>
+			<div class="url">
+				ffede.ar
+				<svg width="34" height="34" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" /></svg>
+			</div>
+		</section>
+		<div class="tile foto"><img src="../../public/avatar.jpg" alt="" /></div>
+	</body>
+</html>
