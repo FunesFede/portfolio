@@ -1,0 +1,104 @@
+<!doctype html>
+<!-- Banner para la sección Destacado de LinkedIn (1200 × 627). Se exporta a destacado.png a 2x. Reglas en docs/IDENTIDAD.md -->
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Banner de LinkedIn · Fede</title>
+		<style>
+			@font-face {
+				font-family: "Geist";
+				src: url("../../public/fonts/Geist-Variable.woff2") format("woff2");
+				font-weight: 100 900;
+			}
+			* {
+				box-sizing: border-box;
+				margin: 0;
+			}
+			body {
+				width: 1200px;
+				height: 627px;
+				padding: 28px;
+				display: grid;
+				grid-template-columns: 1fr 372px;
+				grid-template-rows: 1fr 124px;
+				gap: 16px;
+				background: #0a0a0b;
+				color: #fafafa;
+				font-family: "Geist", sans-serif;
+				-webkit-font-smoothing: antialiased;
+			}
+			.tile {
+				border-radius: 20px;
+				border: 1.5px solid hsl(240 3.7% 15.9%);
+				overflow: hidden;
+			}
+			.intro {
+				grid-row: 1 / 3;
+				padding: 48px;
+				display: flex;
+				flex-direction: column;
+			}
+			.monograma {
+				height: 72px;
+				align-self: flex-start;
+			}
+			h1 {
+				margin: auto 0 0 -5px;
+				white-space: nowrap;
+				font-size: 100px;
+				font-weight: 600;
+				line-height: 1;
+				letter-spacing: -0.035em;
+			}
+			.azul {
+				color: #5b9dff;
+			}
+			p {
+				margin-top: 24px;
+				font-size: 34px;
+				line-height: 1.3;
+				letter-spacing: -0.01em;
+				color: hsl(0 0% 98% / 0.8);
+			}
+			.url {
+				margin-top: 40px;
+				display: flex;
+				align-items: center;
+				gap: 14px;
+				font-size: 34px;
+				font-weight: 600;
+				letter-spacing: -0.01em;
+				color: #5b9dff;
+			}
+			.foto img {
+				display: block;
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+			}
+			.olas {
+				display: grid;
+				place-items: center;
+			}
+			.olas img {
+				width: 292px;
+			}
+		</style>
+	</head>
+	<body>
+		<section class="tile intro">
+			<svg class="monograma" viewBox="12 6 40 52" fill="none" stroke-width="8">
+				<path d="M24 58 V22 A12 12 0 0 1 48 22" stroke="#fff" />
+				<path d="M12 32 H38" stroke="#5B9DFF" />
+			</svg>
+			<h1>Hola, soy <span class="azul">Fede</span></h1>
+			<p>Estudio Ingeniería en Sistemas<br />de Información.</p>
+			<div class="url">
+				ffede.ar
+				<svg width="34" height="34" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" /></svg>
+			</div>
+		</section>
+		<div class="tile foto"><img src="../../public/avatar.jpg" alt="" /></div>
+		<div class="tile olas"><img src="../../public/brand/elementos/franja-arcos.svg" alt="" /></div>
+	</body>
+</html>
