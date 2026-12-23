@@ -9,9 +9,10 @@ export const SOCIAL_LINKS = [
 	{ label: "LinkedIn", href: "https://www.linkedin.com/in/ffede" },
 ];
 
+// Las etiquetas están en src/i18n (`nav`), por `id`.
 export const NAV_ITEMS = [
-	{ href: "#inicio", label: "Inicio" },
-	{ href: "#proyectos", label: "Proyectos" },
-	{ href: "#habilidades", label: "Habilidades" },
-	{ href: "#contacto", label: "Contacto" },
+	{ id: "inicio", href: "#inicio" },
+	{ id: "proyectos", href: "#proyectos" },
+	{ id: "habilidades", href: "#habilidades" },
+	{ id: "contacto", href: "#contacto" },
 ];

@@ -10,6 +10,10 @@ Oscura, sobria y cercana. El color de marca aparece como firma, no como relleno.
 - Sin mayúsculas sostenidas ni signos de exclamación.
 - Se conservan los guiños de foca y océano ("sumergido en código", "inmersiones", "volver a la superficie"), siempre medidos.
 
+### Idiomas
+
+Los textos están en `src/i18n/es.js` y `src/i18n/en.js`, con las mismas claves. Se agregan siempre en los dos. En inglés se adaptan los guiños en lugar de traducirlos palabra por palabra ("Deep in code", "come up for air").
+
 ## Monograma
 
 Una "f" minúscula sobre la grilla de 64, con trazo uniforme de 8 y extremos rectos.

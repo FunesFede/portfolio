@@ -1,11 +1,15 @@
 import Monograma from "./Monograma";
 import BrandArt from "./BrandArt";
+import { useLanguage } from "../i18n/language";
 import { NAV_ITEMS, SOCIAL_LINKS } from "../data/links";
 
-const FOOTER_LINKS = [...NAV_ITEMS, ...SOCIAL_LINKS.map((link) => ({ ...link, external: true }))];
-
 export default function Footer() {
+	const { t } = useLanguage();
 	const year = new Date().getFullYear();
+	const links = [
+		...NAV_ITEMS.map(({ id, href }) => ({ href, label: t.nav[id] })),
+		...SOCIAL_LINKS.map((link) => ({ ...link, external: true })),
+	];
 
 	return (
 		<footer className='border-t border-border py-12'>
@@ -15,13 +19,13 @@ export default function Footer() {
 						<Monograma className='h-10 w-auto text-foreground' />
 						<span className='text-3xl font-semibold leading-[0.98] tracking-[-0.02em]'>Fede</span>
 					</div>
-					<p className='mt-4 max-w-sm text-sm text-pretty text-muted-foreground'>“Si fuera una foca, no estaría escribiendo esto. Ojalá ser una foca.”</p>
+					<p className='mt-4 max-w-sm text-sm text-pretty text-muted-foreground'>{t.footer.quote}</p>
 				</div>
 
-				<nav aria-label='Enlaces del pie de página'>
+				<nav aria-label={t.footer.nav}>
 					<ul className='flex flex-wrap gap-x-6'>
-						{FOOTER_LINKS.map((link) => (
-							<li key={link.label}>
+						{links.map((link) => (
+							<li key={link.href}>
 								<a
 									href={link.href}
 									className='inline-flex min-h-11 items-center font-mono text-xs text-muted-foreground transition-colors hover:text-brand-blue'

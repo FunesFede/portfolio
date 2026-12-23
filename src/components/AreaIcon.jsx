@@ -4,14 +4,14 @@
  */
 const ICONOS = {
 	// Paréntesis: dos arcos enfrentados
-	Programación: (
+	programacion: (
 		<>
 			<path d='M12 4 A12 12 0 0 0 12 28' stroke='currentColor' />
 			<path d='M20 4 A12 12 0 0 1 20 28' className='stroke-brand-blue' />
 		</>
 	),
 	// Barras verticales de distinta altura
-	"Datos y modelos": (
+	datos: (
 		<>
 			<path d='M6 28 V16' stroke='currentColor' />
 			<path d='M16 28 V4' className='stroke-brand-blue' />
@@ -19,7 +19,7 @@ const ICONOS = {
 		</>
 	),
 	// Capas apiladas
-	"Sistemas e infraestructura": (
+	infraestructura: (
 		<>
 			<path d='M4 6 H28' stroke='currentColor' />
 			<path d='M4 16 H28' className='stroke-brand-blue' />
@@ -27,14 +27,14 @@ const ICONOS = {
 		</>
 	),
 	// Arco sobre una base: estructura
-	"Ingeniería de software": (
+	software: (
 		<>
 			<path d='M6 20 A10 10 0 0 1 26 20' stroke='currentColor' />
 			<path d='M2 26 H30' className='stroke-brand-blue' />
 		</>
 	),
 	// Ciclo iterativo: arco de tres cuartos y una barra en la apertura
-	"Modelado y metodologías": (
+	modelado: (
 		<>
 			<path d='M16 6 A10 10 0 1 1 6 16' stroke='currentColor' />
 			<path d='M2 6 H16' className='stroke-brand-blue' />
