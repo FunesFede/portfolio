@@ -1,0 +1,33 @@
+<!-- Portada del perfil de LinkedIn (1584 × 396), solo con elementos de marca. Se exporta a perfil-elementos.png a 2x. Reglas en docs/IDENTIDAD.md -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="1584" height="396">
+  <rect width="1584" height="396" fill="#0A0A0B"/>
+  <!-- Olas: la foto de perfil tapa la parte de abajo -->
+  <rect x="28" y="28" width="472" height="340" rx="20" fill="#123E8C"/>
+  <path d="M84 100 A18 18 0 0 1 120 100 A18 18 0 0 0 156 100 A18 18 0 0 1 192 100 A18 18 0 0 0 228 100 A18 18 0 0 1 264 100 A18 18 0 0 0 300 100 A18 18 0 0 1 336 100 A18 18 0 0 0 372 100 A18 18 0 0 1 408 100 A18 18 0 0 0 444 100" fill="none" stroke="#5B9DFF" stroke-width="12"/>
+  <!-- Arco y barra -->
+  <rect x="516" y="28" width="200" height="162" rx="20" fill="#5B9DFF"/>
+  <path d="M564 142 A52 52 0 0 1 668 142" fill="none" stroke="#0A0A0B" stroke-width="20"/>
+  <rect x="516" y="206" width="200" height="162" rx="20" fill="#7A8599"/>
+  <path d="M556 287 H676" fill="none" stroke="#0A0A0B" stroke-width="20"/>
+  <!-- Arcos concéntricos -->
+  <path d="M744 246 A158 158 0 0 1 1060 246" fill="none" stroke="#A9C8FF" stroke-width="24"/>
+  <path d="M784 246 A118 118 0 0 1 1020 246" fill="none" stroke="#5B9DFF" stroke-width="24"/>
+  <path d="M824 246 A78 78 0 0 1 980 246" fill="none" stroke="#123E8C" stroke-width="24"/>
+  <path d="M864 246 A38 38 0 0 1 940 246" fill="none" stroke="#A9C8FF" stroke-width="24"/>
+  <path d="M732 308 H1072" fill="none" stroke="#5B9DFF" stroke-width="24"/>
+  <!-- Barras, arcos apilados y olas -->
+  <rect x="1088" y="28" width="228" height="104" rx="20" fill="#A9C8FF"/>
+  <path d="M1124 64 H1280" fill="none" stroke="#123E8C" stroke-width="12"/>
+  <path d="M1124 96 H1212" fill="none" stroke="#123E8C" stroke-width="12"/>
+  <rect x="1088" y="148" width="228" height="220" rx="20" fill="#123E8C"/>
+  <path d="M1160 222 A42 42 0 0 1 1244 222" fill="none" stroke="#A9C8FF" stroke-width="16"/>
+  <path d="M1160 282 A42 42 0 0 1 1244 282" fill="none" stroke="#5B9DFF" stroke-width="16"/>
+  <path d="M1160 342 A42 42 0 0 1 1244 342" fill="none" stroke="#0A0A0B" stroke-width="16"/>
+  <rect x="1332" y="28" width="224" height="220" rx="20" fill="#5B9DFF"/>
+  <path d="M1364 90 A16 16 0 0 1 1396 90 A16 16 0 0 0 1428 90 A16 16 0 0 1 1460 90 A16 16 0 0 0 1492 90 A16 16 0 0 1 1524 90" fill="none" stroke="#123E8C" stroke-width="12"/>
+  <path d="M1364 138 A16 16 0 0 1 1396 138 A16 16 0 0 0 1428 138 A16 16 0 0 1 1460 138 A16 16 0 0 0 1492 138 A16 16 0 0 1 1524 138" fill="none" stroke="#0A0A0B" stroke-width="12"/>
+  <path d="M1364 186 A16 16 0 0 1 1396 186 A16 16 0 0 0 1428 186 A16 16 0 0 1 1460 186 A16 16 0 0 0 1492 186 A16 16 0 0 1 1524 186" fill="none" stroke="#123E8C" stroke-width="12"/>
+  <rect x="1332" y="264" width="224" height="104" rx="20" fill="#7A8599"/>
+  <path d="M1364 332 A30 30 0 0 1 1424 332" fill="none" stroke="#0A0A0B" stroke-width="14"/>
+  <path d="M1464 332 A30 30 0 0 1 1524 332" fill="none" stroke="#0A0A0B" stroke-width="14"/>
+</svg>
